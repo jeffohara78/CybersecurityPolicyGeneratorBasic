@@ -1,0 +1,14 @@
+C:\Users\Jeff\source\repos\CybersecurityPolicyGenerator\CybersecurityPolicyGenerator\obj\Debug\net8.0\CybersecurityPolicyGenerator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Jeff\source\repos\CybersecurityPolicyGenerator\CybersecurityPolicyGenerator\obj\Debug\net8.0\CybersecurityPolicyGenerator.AssemblyInfoInputs.cache
+C:\Users\Jeff\source\repos\CybersecurityPolicyGenerator\CybersecurityPolicyGenerator\obj\Debug\net8.0\CybersecurityPolicyGenerator.AssemblyInfo.cs
+C:\Users\Jeff\source\repos\CybersecurityPolicyGenerator\CybersecurityPolicyGenerator\obj\Debug\net8.0\CybersecurityPolicyGenerator.csproj.CoreCompileInputs.cache
+C:\Users\Jeff\source\repos\CybersecurityPolicyGenerator\CybersecurityPolicyGenerator\bin\Debug\net8.0\CybersecurityPolicyGenerator.exe
+C:\Users\Jeff\source\repos\CybersecurityPolicyGenerator\CybersecurityPolicyGenerator\bin\Debug\net8.0\CybersecurityPolicyGenerator.deps.json
+C:\Users\Jeff\source\repos\CybersecurityPolicyGenerator\CybersecurityPolicyGenerator\bin\Debug\net8.0\CybersecurityPolicyGenerator.runtimeconfig.json
+C:\Users\Jeff\source\repos\CybersecurityPolicyGenerator\CybersecurityPolicyGenerator\bin\Debug\net8.0\CybersecurityPolicyGenerator.dll
+C:\Users\Jeff\source\repos\CybersecurityPolicyGenerator\CybersecurityPolicyGenerator\bin\Debug\net8.0\CybersecurityPolicyGenerator.pdb
+C:\Users\Jeff\source\repos\CybersecurityPolicyGenerator\CybersecurityPolicyGenerator\obj\Debug\net8.0\CybersecurityPolicyGenerator.dll
+C:\Users\Jeff\source\repos\CybersecurityPolicyGenerator\CybersecurityPolicyGenerator\obj\Debug\net8.0\refint\CybersecurityPolicyGenerator.dll
+C:\Users\Jeff\source\repos\CybersecurityPolicyGenerator\CybersecurityPolicyGenerator\obj\Debug\net8.0\CybersecurityPolicyGenerator.pdb
+C:\Users\Jeff\source\repos\CybersecurityPolicyGenerator\CybersecurityPolicyGenerator\obj\Debug\net8.0\CybersecurityPolicyGenerator.genruntimeconfig.cache
+C:\Users\Jeff\source\repos\CybersecurityPolicyGenerator\CybersecurityPolicyGenerator\obj\Debug\net8.0\ref\CybersecurityPolicyGenerator.dll

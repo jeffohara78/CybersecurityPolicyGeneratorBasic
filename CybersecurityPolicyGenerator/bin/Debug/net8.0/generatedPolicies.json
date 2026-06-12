@@ -1,0 +1,44 @@
+[
+  {
+    "PolicyId": 1001,
+    "DateGenerated": "2026-06-12T14:08:01.6320611-07:00",
+    "PolicyTitle": "Pfizer - Remote Work Security Policy",
+    "PolicyText": "1. Purpose\nThe purpose of this policy is to define cybersecurity expectations for Pfizer. This policy is intended to help protect company systems, accounts, devices, and information from unauthorized access, misuse, or loss.\n\n2. Scope\nThis policy applies to employees, contractors, temporary workers, and any other individuals who access company systems or information. Users are expected to follow this policy when using company-owned or approved technology resources.\n\n3. Policy Owner\nThe owner of this policy is: Security. The policy owner is responsible for reviewing the policy, answering questions, and coordinating updates when business or security needs change.\n\n4. Account and Password Requirements\nUsers must create passwords or passphrases that are at least 12 characters long. Passwords should not be shared, reused across unrelated systems, or written down in unsecured locations. Users should report suspected password exposure as soon as possible.\n\n5. Multi-Factor Authentication\nMulti-factor authentication is required for important accounts, remote access, administrative accounts, and systems containing sensitive information. Users must not approve authentication prompts they did not initiate.\n\n6. Data Protection\nSensitive data must be protected from unauthorized access, disclosure, loss, or misuse. Access should be limited to users who need the information for approved business purposes. Sensitive information should not be sent, stored, or shared through unapproved systems.\n\n7. Remote Work\nRemote workers must use approved devices, secure network connections, and company-approved applications when accessing business systems. Users should avoid using public or shared computers for company work unless specifically approved.\n\n8. Security Awareness Training\nEmployees must complete required cybersecurity awareness training. Training may include phishing awareness, password security, data protection, remote work safety, and incident reporting.\n\n9. Incident Reporting\nUsers must report suspicious emails, lost or stolen devices, suspected account compromise, malware warnings, accidental data sharing, or unusual system behavior. Incidents should be reported as soon as possible so the organization can respond quickly and reduce potential harm.\n\n10. Review and Updates\nThis policy should be reviewed periodically and updated when systems, risks, business processes, or legal requirements change. Users may be required to acknowledge updated versions of this policy.\n",
+    "OrganizationName": null,
+    "PolicyType": null,
+    "PolicyOwner": null,
+    "MinimumPasswordLength": 0,
+    "RequiresMfa": false,
+    "AllowsRemoteWork": false,
+    "HandlesSensitiveData": false,
+    "RequiresEmployeeTraining": false
+  },
+  {
+    "PolicyId": 1002,
+    "DateGenerated": "2026-06-12T14:17:18.8021073-07:00",
+    "PolicyTitle": "Global Credit Union - General Security Policy",
+    "PolicyText": "1. Purpose\nThe purpose of this policy is to define cybersecurity expectations for Global Credit Union. This policy is intended to help protect company systems, accounts, devices, and information from unauthorized access, misuse, or loss.\n\n2. Scope\nThis policy applies to employees, contractors, temporary workers, and any other individuals who access company systems or information. Users are expected to follow this policy when using company-owned or approved technology resources.\n\n3. Policy Owner\nThe owner of this policy is: Compliance. The policy owner is responsible for reviewing the policy, answering questions, and coordinating updates when business or security needs change.\n\n4. Account and Password Requirements\nUsers must create passwords or passphrases that are at least 14 characters long. Passwords should not be shared, reused across unrelated systems, or written down in unsecured locations. Users should report suspected password exposure as soon as possible.\n\n5. Multi-Factor Authentication\nMulti-factor authentication is required for important accounts, remote access, administrative accounts, and systems containing sensitive information. Users must not approve authentication prompts they did not initiate.\n\n6. Data Protection\nSensitive data must be protected from unauthorized access, disclosure, loss, or misuse. Access should be limited to users who need the information for approved business purposes. Sensitive information should not be sent, stored, or shared through unapproved systems.\n\n7. Remote Work\nRemote work is not generally permitted unless approved by management. Any approved remote access should follow company security requirements.\n\n8. Security Awareness Training\nEmployees must complete required cybersecurity awareness training. Training may include phishing awareness, password security, data protection, remote work safety, and incident reporting.\n\n9. Incident Reporting\nUsers must report suspicious emails, lost or stolen devices, suspected account compromise, malware warnings, accidental data sharing, or unusual system behavior. Incidents should be reported as soon as possible so the organization can respond quickly and reduce potential harm.\n\n10. Review and Updates\nThis policy should be reviewed periodically and updated when systems, risks, business processes, or legal requirements change. Users may be required to acknowledge updated versions of this policy.\n",
+    "OrganizationName": "Global Credit Union",
+    "PolicyType": "General Security Policy",
+    "PolicyOwner": "Compliance",
+    "MinimumPasswordLength": 14,
+    "RequiresMfa": true,
+    "AllowsRemoteWork": false,
+    "HandlesSensitiveData": true,
+    "RequiresEmployeeTraining": true
+  },
+  {
+    "PolicyId": 1003,
+    "DateGenerated": "2026-06-12T14:20:43.9150997-07:00",
+    "PolicyTitle": "Happy Humpers Weekly - Password Policy",
+    "PolicyText": "1. Purpose\nThe purpose of this policy is to define cybersecurity expectations for Happy Humpers Weekly. This policy is intended to help protect company systems, accounts, devices, and information from unauthorized access, misuse, or loss.\n\n2. Scope\nThis policy applies to employees, contractors, temporary workers, and any other individuals who access company systems or information. Users are expected to follow this policy when using company-owned or approved technology resources.\n\n3. Policy Owner\nThe owner of this policy is: IT. The policy owner is responsible for reviewing the policy, answering questions, and coordinating updates when business or security needs change.\n\n4. Account and Password Requirements\nUsers must create passwords or passphrases that are at least 12 characters long. Passwords should not be shared, reused across unrelated systems, or written down in unsecured locations. Users should report suspected password exposure as soon as possible.\n\n5. Multi-Factor Authentication\nMulti-factor authentication is required for important accounts, remote access, administrative accounts, and systems containing sensitive information. Users must not approve authentication prompts they did not initiate.\n\n6. Data Protection\nUsers should still protect business information and avoid sharing company data through unapproved tools, even if sensitive data is not commonly handled.\n\n7. Remote Work\nRemote workers must use approved devices, secure network connections, and company-approved applications when accessing business systems. Users should avoid using public or shared computers for company work unless specifically approved.\n\n8. Security Awareness Training\nEmployees must complete required cybersecurity awareness training. Training may include phishing awareness, password security, data protection, remote work safety, and incident reporting.\n\n9. Incident Reporting\nUsers must report suspicious emails, lost or stolen devices, suspected account compromise, malware warnings, accidental data sharing, or unusual system behavior. Incidents should be reported as soon as possible so the organization can respond quickly and reduce potential harm.\n\n10. Review and Updates\nThis policy should be reviewed periodically and updated when systems, risks, business processes, or legal requirements change. Users may be required to acknowledge updated versions of this policy.\n",
+    "OrganizationName": "Happy Humpers Weekly",
+    "PolicyType": "Password Policy",
+    "PolicyOwner": "IT",
+    "MinimumPasswordLength": 12,
+    "RequiresMfa": true,
+    "AllowsRemoteWork": true,
+    "HandlesSensitiveData": false,
+    "RequiresEmployeeTraining": true
+  }
+]
